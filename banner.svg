@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Olakunle Akinosi — Search, growth and systems</title>
+  <desc id="desc">SEO and growth marketing meets AI and automation. Turning search into growth, and processes into systems.</desc>
+  <rect width="1280" height="420" rx="24" fill="#0c1728"/>
+  <path d="M840 0V420M1020 0V420M1200 0V420M800 100H1280M800 220H1280M800 340H1280" stroke="#1b2c44" stroke-width="1"/>
+  <rect x="0" y="0" width="8" height="420" fill="#56b6ff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="68" fill="#88caff" font-size="21" font-weight="700" letter-spacing="4">SEARCH / GROWTH / SYSTEMS</text>
+    <text x="52" y="150" fill="#f3f6fa" font-size="66" font-weight="700" letter-spacing="-2">Olakunle Akinosi</text>
+    <text x="56" y="212" fill="#d7e1ef" font-size="30">Turning search into growth.</text>
+    <text x="56" y="256" fill="#d7e1ef" font-size="30">Turning processes into systems.</text>
+    <rect x="56" y="315" width="335" height="48" rx="24" fill="#183953"/>
+    <text x="223.5" y="346" fill="#a6d9ff" font-size="21" font-weight="700" text-anchor="middle">SEO &amp; GROWTH MARKETING</text>
+    <rect x="405" y="315" width="263" height="48" rx="24" fill="#162c40" stroke="#34556e"/>
+    <text x="536.5" y="346" fill="#d8e8f3" font-size="21" font-weight="700" text-anchor="middle">AI &amp; AUTOMATION</text>
+    <path d="M856 304V245H946V184H1036V123H1168" fill="none" stroke="#56b6ff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M1146 102L1168 123L1146 144" fill="none" stroke="#56b6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#0c1728" stroke="#8cd2ff" stroke-width="4">
+      <circle cx="856" cy="304" r="10"/><circle cx="946" cy="245" r="10"/><circle cx="1036" cy="184" r="10"/>
+    </g>
+    <text x="1012" y="369" fill="#8da6be" font-size="18" text-anchor="middle" letter-spacing="2">RESEARCH → BUILD → MEASURE</text>
+  </g>
+</svg>
